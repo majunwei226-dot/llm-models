@@ -1,2 +1,3 @@
-# ai-zhibo-models
-AI 智播微调模型与 LoRA 版本备份
+# 微调模型
+
+存放 AI 智播微调模型与 LoRA 版本备份。
